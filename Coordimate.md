@@ -1,12 +1,5 @@
 # Proyecto UX - Maquetación de Frontend para Mobile en React Native
 
-Este repositorio contiene el código fuente para la aplicación móvil COORDIMATE desarrollada en **React Native** como parte de la materia de **UX** de la maestría en Ingenieria de Software MISO. La aplicación ha sido diseñada y desarrollada siguiendo el sistema de diseño de Material Design, y está lista para ejecutarse tanto en dispositivos Android como en el navegador web para su visualización.
-
-## Descargar APK
-Para facilitar la instalación, puedes descargar el APK directamente en tu dispositivo Android desde el siguiente enlace:
-
-[Link de descarga APK](Descargar APK)
-
 ## Clonar el proyecto
 Tambipen puedes clonar el proyecto y correrlo en tu computadora.
 
