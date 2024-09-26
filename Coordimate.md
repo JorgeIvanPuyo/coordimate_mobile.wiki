@@ -5,7 +5,7 @@ Este repositorio contiene el código fuente para la aplicación móvil COORDIMAT
 ## Descargar APK
 Para facilitar la instalación, puedes descargar el APK directamente en tu dispositivo Android desde el siguiente enlace:
 
-(Link de descarga APK)[Descargar APK]
+[Link de descarga APK](Descargar APK)
 
 ## Clonar el proyecto
 Tambipen puedes clonar el proyecto y correrlo en tu computadora.
