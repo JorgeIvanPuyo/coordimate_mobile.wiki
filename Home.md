@@ -1,7 +1,7 @@
 # Proyecto UX - Maquetación de Frontend para Mobile en React Native COORDIMATE
 
 ## Descargar APK.
-[Formas de visualizar la aplicación Mobile](https://github.com/JorgeIvanPuyo/coordimate_mobile/wiki/Coordimate)  
+[Link de descarga]()  
 
 ## Correr aplicación en local.  
 [Instrucciones para despliegue en local](https://github.com/JorgeIvanPuyo/coordimate_mobile/wiki/Coordimate) 
