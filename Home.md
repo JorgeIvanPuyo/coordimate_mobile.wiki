@@ -9,4 +9,4 @@ Este repositorio contiene el código fuente para la aplicación móvil COORDIMAT
 [Instrucciones para despliegue en local](https://github.com/JorgeIvanPuyo/coordimate_mobile/wiki/Coordimate) 
 
 ## Pantallas desarrolladas.  
-[Prototipo interactivo en Figma](https://www.figma.com/proto/KmrxOMGrcTNCLcMIZY64PE/Coordimate?node-id=101-5053&node-type=frame&t=8vu9bVf6LjRHbmCU-0&scaling=min-zoom&content-scaling=fixed&page-id=33%3A2586&starting-point-node-id=89%3A1439)
+[Prototipo interactivo en Figma](https://www.figma.com/proto/KmrxOMGrcTNCLcMIZY64PE/Coordimate?node-id=172-4431&node-type=frame&t=GwYv3hKgXaoiGCXC-0&scaling=min-zoom&content-scaling=fixed&page-id=2%3A152)
